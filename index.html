@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Consistency (com.gulesh.consistency)</title>
+  <meta name="description" content="Official Privacy Policy for Consistency Android App (com.gulesh.consistency) developed by LeoVantage Web Studio. 100% offline-first with zero data collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #F5F4F0;
+      --card: #FFFFFF;
+      --container: #EDEBE4;
+      --subtle: #F8F7F4;
+      --outline: #E7E5DF;
+      --ink: #14171F;
+      --muted: #5B6170;
+      --cobalt: #2E5BFF;
+      --teal: #0D9488;
+      --teal-tint: #CCFBF1;
+      --teal-text: #0F766E;
+      --terracotta: #EA580C;
+      --terracotta-tint: #FFF4ED;
+      --terracotta-border: #FDBA74;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0B0E14;
+        --card: #141923;
+        --container: #1C2331;
+        --subtle: #171D29;
+        --outline: #222938;
+        --ink: #F1F5F9;
+        --muted: #94A3B8;
+        --cobalt: #5C82FF;
+        --teal: #2DD4BF;
+        --teal-tint: #0E2A2A;
+        --teal-text: #2DD4BF;
+        --terracotta: #FB923C;
+        --terracotta-tint: #1F1713;
+        --terracotta-border: rgba(251, 146, 60, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--card);
+      border-bottom: 1px solid var(--outline);
+    }
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #14171F;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-name { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.75rem; color: var(--muted); display: block; line-height: 1.1; }
+
+    .nav-pills {
+      display: inline-flex;
+      background: var(--container);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .nav-pills a {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-pills a.active {
+      background: var(--cobalt);
+      color: #FFFFFF;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--outline);
+      border-radius: 20px;
+      padding: 26px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .badge-teal { background: var(--teal-tint); color: var(--teal-text); }
+    .badge-mono {
+      background: var(--subtle);
+      border: 1px solid var(--outline);
+      color: var(--muted);
+      font-family: 'Red Hat Mono', monospace;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: -0.03em;
+      line-height: 1.25;
+    }
+    .lead { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--outline);
+      border-radius: 20px;
+      padding: 22px 24px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 0.94rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.94rem; }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    strong { color: var(--ink); }
+    code {
+      font-family: 'Red Hat Mono', monospace;
+      font-size: 0.85em;
+      background: var(--subtle);
+      border: 1px solid var(--outline);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: var(--ink);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .summary-box {
+      background: var(--subtle);
+      border: 1px solid var(--outline);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .summary-label { font-size: 0.76rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .summary-val { font-size: 0.95rem; font-weight: 700; color: var(--ink); margin-top: 3px; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .contact-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--outline);
+      background: var(--subtle);
+      transition: border-color 0.15s ease;
+    }
+    .contact-btn:hover { border-color: var(--cobalt); }
+    .contact-btn .lbl { font-size: 0.76rem; font-weight: 600; color: var(--muted); }
+    .contact-btn .val { font-size: 0.95rem; font-weight: 700; color: var(--cobalt); word-break: break-all; }
+    .contact-btn.wa { background: var(--teal-tint); border-color: transparent; }
+    .contact-btn.wa .val { color: var(--teal-text); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding-top: 8px;
+    }
+    footer a { color: var(--cobalt); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 108 108" fill="none">
+            <path d="M74 36 A26 26 0 1 0 74 72" stroke="#2E5BFF" stroke-width="9" stroke-linecap="round"/>
+            <path d="M65 43 A16 16 0 1 0 65 65" stroke="#2DD4BF" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="54" cy="54" r="6" fill="#FB923C"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Consistency</span>
+          <span class="brand-sub">by LeoVantage Web Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-pills" aria-label="Legal navigation">
+        <a href="/" class="active">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-teal">100% Offline-First • Zero Tracking</span>
+        <span class="badge badge-mono">com.gulesh.consistency</span>
+        <span class="badge badge-mono">Effective: Dec 18, 2026</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        This Privacy Policy explains how <strong>Consistency</strong> (Android package <code>com.gulesh.consistency</code>), developed and published by <strong>LeoVantage Web Studio</strong>, handles your data. In short: your data stays on your device, and we do not collect or share it.
+      </p>
+
+      <div class="summary-grid">
+        <div class="summary-box">
+          <div class="summary-label">Data Collected</div>
+          <div class="summary-val">None (Zero)</div>
+        </div>
+        <div class="summary-box">
+          <div class="summary-label">Data Shared</div>
+          <div class="summary-val">None (Zero Third Parties)</div>
+        </div>
+        <div class="summary-box">
+          <div class="summary-label">Storage Location</div>
+          <div class="summary-val">Local Device Only</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Offline-First Architecture &amp; Local Storage</h2>
+      <p>
+        Consistency is designed as a 100% offline-first personal focus, daily balance, habit tracking, and smart notes Android application. Every priority category, daily minimum target, focus session log, balance score, weekly reflection, note, attached image, PDF document, and ink/text annotation you create is stored strictly in local app-private storage (SQLite / Room &amp; local files) on your Android device.
+      </p>
+      <p>
+        Consistency does not require user account registration, login, or an active internet connection to function.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Personal &amp; Sensitive Data Collection</h2>
+      <p>
+        <strong>LeoVantage Web Studio does not collect, store, transmit, sell, rent, or share any personal or sensitive user data.</strong> Specifically:
+      </p>
+      <ul>
+        <li>We do not collect names, email addresses, phone numbers, precise/coarse location, contacts, photos, or documents on any remote server.</li>
+        <li>We do not embed advertising SDKs, behavioral tracking pixels, or third-party analytics SDKs inside the Consistency Android application.</li>
+        <li>We do not read or transmit your notes, study PDFs, focus timers, or task history to any cloud service.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Device Permissions &amp; Exact Usage</h2>
+      <p>Consistency requests only the minimal Android system permissions required for its core on-device features:</p>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used solely to display your live Focus Timer countdown notification, timer completion alerts, and optional evening balance or revision reminders you choose to enable.</li>
+        <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used while an active Focus or Break timer is running so the countdown stays wall-clock accurate even when your phone screen locks or you switch apps.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used optionally for subtle timer completion feedback.</li>
+        <li><strong>User-Selected Files (Android Storage Access Framework / System Picker):</strong> Accessed only when you explicitly choose an image or PDF to attach to a note, or when you manually trigger <em>Export Full ZIP Backup</em> or <em>Restore from ZIP Backup</em> in Settings. The app never scans your device storage in the background.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>
+        Because Consistency collects zero personal data, no user data is shared with any third-party companies, advertisers, brokers, or external servers. If you manually initiate an email or WhatsApp support message from the Settings screen, you directly interact with your chosen email client or WhatsApp under their respective privacy policies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Data Backup, Retention &amp; Deletion</h2>
+      <p>
+        You retain 100% ownership and control over your data at all times:
+      </p>
+      <ul>
+        <li><strong>Export &amp; Portability:</strong> You may export your entire local library (priorities, focus records, notes, attached media, and annotations) into a portable ZIP file at any time via <em>Settings &rarr; Export Full ZIP Backup</em>.</li>
+        <li><strong>Complete Deletion:</strong> You can delete individual items inside the app (and empty Trash), clear app storage in Android System Settings, or uninstall Consistency to permanently delete all locally stored data from your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Consistency does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction), as no personal data is collected or transmitted by the application.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if new features (such as optional cloud sync) are introduced in future versions. Any changes will be posted on this page and inside the app with an updated Effective Date.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact &amp; Support</h2>
+      <p>
+        If you have any questions, privacy requests, or feedback regarding <strong>Consistency</strong> (<code>com.gulesh.consistency</code>), please contact <strong>LeoVantage Web Studio</strong>:
+      </p>
+      <div class="contact-grid">
+        <a class="contact-btn" href="mailto:info@leovantagewebstudio.com?subject=Consistency%20App%20Privacy%20Inquiry">
+          <span class="lbl">Email Support</span>
+          <span class="val">info@leovantagewebstudio.com</span>
+        </a>
+        <a class="contact-btn wa" href="https://wa.me/919584940595" target="_blank" rel="noopener noreferrer">
+          <span class="lbl">WhatsApp Support</span>
+          <span class="val">+91 9584940595</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 LeoVantage Web Studio &bull; Consistency (<code>com.gulesh.consistency</code>) &bull; <a href="/terms">Terms &amp; Conditions</a>
+    </footer>
+  </main>
+</body>
+</html>
